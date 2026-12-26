@@ -85,3 +85,26 @@ textarea { resize:vertical; }
 .pal { display:flex; align-items:center; gap:8px; font-size:12.5px; }
 .pal input { width:36px; height:30px; padding:0; border-radius:6px; flex:none; }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* 更多功能 */
+.tiles { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
+.tile { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:18px 8px; display:flex; flex-direction:column; align-items:center; gap:6px; font-size:15px; }
+.tile .ti { font-size:30px; }
+.subhead { display:flex; align-items:center; gap:10px; padding:8px 12px; background:var(--panel); border-bottom:1px solid var(--line); }
+.chips { display:flex; gap:6px; overflow-x:auto; padding:2px 0; flex-wrap:wrap; }
+.cmt { font-size:14px; padding:4px 0; border-bottom:1px dashed var(--line); }
+.mini { border:0; background:none; color:var(--mute); font-size:12px; padding:0 6px; }
+.card.left { text-align:left; align-items:stretch; }
+.card.dim { opacity:.55; }
+.cal { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; }
+.calh { text-align:center; color:var(--mute); font-size:12px; }
+.cald { position:relative; aspect-ratio:1; border:1px solid var(--line); background:var(--panel); border-radius:10px; font-size:14px; }
+.cald i { position:absolute; right:4px; top:0; font-style:normal; color:var(--accent); }
+.cald.act { background:#e5484d; color:#fff; } .cald.pred { background:#f0883e55; } .cald.fer { background:#4aa3f055; } .cald.ovu { background:#a35bf0aa; color:#fff; }
+.cald.today { outline:2px solid var(--accent2); } .cald.sel { outline:3px solid var(--accent); }
+.bars { display:flex; align-items:flex-end; gap:2px; height:84px; }
+.bar { flex:1; background:var(--accent); border-radius:2px 2px 0 0; min-width:2px; }
+.stk { max-height:120px; max-width:60%; border-radius:10px; vertical-align:middle; }
+.stkgrid { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+.stkpick { background:var(--panel2); border:1px solid var(--line); border-radius:12px; padding:6px; display:flex; flex-direction:column; align-items:center; gap:4px; font-size:11px; color:var(--text); }
+.stkpick img { width:100%; max-height:90px; object-fit:contain; }
+canvas.house { width:100%; height:auto; border-radius:14px; border:1px solid var(--line); background:#0002; touch-action:manipulation; }
